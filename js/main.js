@@ -106,8 +106,9 @@
     const earlierContainer = document.getElementById('news-earlier');
     const toggleBtn = document.getElementById('news-toggle');
 
-    const recent = newsData.filter((n) => n.recent);
-    const earlier = newsData.filter((n) => !n.recent);
+    const NEWS_VISIBLE_COUNT = 6;
+    const recent = newsData.slice(0, NEWS_VISIBLE_COUNT);
+    const earlier = newsData.slice(NEWS_VISIBLE_COUNT);
 
     recent.forEach((item) => {
       recentList.appendChild(createNewsItem(item));

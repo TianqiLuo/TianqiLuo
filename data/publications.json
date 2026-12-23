@@ -1,10 +1,53 @@
 [
   {
     "year": 2026,
+    "date": "2026.11",
+    "venue": "ArXiv 2026",
+    "title": "MoL-SQL: A Controlled Benchmark for Mixture-of-Language Text-to-SQL",
+    "authors": ["Tianqi Luo", "Boyan Li", "Yuyu Luo"],
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.22333",
+      "code": "https://github.com/MoL-SQL/MoL-SQL"
+    },
+    "image": "assets/publication/MoL-SQL.png",
+    "badges": [],
+    "highlight": false
+  },
+  {
+    "year": 2026,
+    "date": "2026.08",
+    "venue": "ArXiv 2026",
+    "title": "DataSpace: Benchmarking Data Agents for Verifiable Analytics over Heterogeneous Workspaces",
+    "authors": ["Boyan Li", "Zhuowen Liang", "Yupeng Xie", "Xiaotian Lin", "Tianqi Luo", "Xinyu Liu", "Yizhang Zhu", "Zhangyang Peng", "Yuan Li", "Zhengxuan Zhang", "Jiayi Zhang", "Nan Tang", "Guoliang Li", "Yuyu Luo"],
+    "links": {
+      "paper": "https://arxiv.org/abs/2608.03451",
+      "homepage": "https://dataspace-bench.github.io/",
+      "code": "https://github.com/HKUSTDial/DataSpace"
+    },
+    "image": "assets/publication/DataSpace.png",
+    "badges": ["KDD Cup 2026 Official Benchmark"],
+    "highlight": false
+  },
+  {
+    "year": 2026,
+    "date": "2026.04",
+    "venue": "ArXiv 2026",
+    "title": "Exploring Agentic Visual Analytics: A Co-Evolutionary Framework of Roles and Workflows",
+    "authors": ["Tianqi Luo", "Leixian Shen", "Yuyu Luo"],
+    "links": {
+      "paper": "https://arxiv.org/abs/2604.15813",
+      "homepage": "https://agenticva.github.io/AgenticVA/"
+    },
+    "image": "assets/publication/AgenticVA.png",
+    "badges": [],
+    "highlight": false
+  },
+  {
+    "year": 2026,
     "date": "2026.02",
     "venue": "ArXiv 2026",
-    "title": "Text2GQL-Bench: A Text to Graph Query Language Benchmark",
-    "authors": ["Shijian Lyu", "Lingyun Ban", "Zihao Wu", "Tianqi Luo", "Jiaxin Liu", "Changsheng Ma", "Yuyu Luo", "Nan Tang", "Sheng Qi", "Hao Lin", "Yue Liu"],
+    "title": "Text2GraphQuery-Bench: A Text to Graph Query Benchmark",
+    "authors": ["Songlin Lyu", "Lujie Ban", "Zihang Wu", "Tianqi Luo", "Jirong Liu", "Ayoub Moussaid", "Oskar van Rest", "Heng Lin", "Chenhao Ma", "Nan Tang", "Shipeng Qi", "Yongchao Liu", "Zhan Qiu", "Juelu Zhang", "Jiajun Zheng"],
     "links": {
       "paper": "https://arxiv.org/abs/2602.11745",
       "code": "https://github.com/ldbc/Text2GraphQuery-DataGen"
@@ -44,7 +87,7 @@
     "year": 2025,
     "date": "2025.09",
     "venue": "NeurIPS 2025",
-    "title": "nvBench 2.0: A Benchmark for Natural Language to Visualization under Ambiguity",
+    "title": "nvBench 2.0: Resolving Ambiguity in Text-to-Visualization through Stepwise Reasoning",
     "authors": ["Tianqi Luo", "Chuhan Huang", "Leixian Shen", "Boyan Li", "Shuyu Shen", "Wei Zeng", "Nan Tang", "Yuyu Luo"],
     "links": {
       "paper": "https://arxiv.org/abs/2503.12880",
